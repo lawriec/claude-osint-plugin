@@ -55,6 +55,7 @@ Comprehensive directory of OSINT platforms organized by domain. For each platfor
 | **Sherlock** | github.com/sherlock-project/sherlock | None (CLI) | Check username across 400+ sites | Starting point for username enumeration |
 | **Maigret** | github.com/soxoj/maigret | None (CLI) | Username search across 2500+ sites; richer than Sherlock | Deep username search with profile parsing |
 | **WhatsMyName** | whatsmyname.app | None | Web-based username search | Quick browser-based username check |
+| **UserSearch** | [usersearch.com](https://usersearch.com/) | Some username searches need no account; full access requires an account and premium data is paid | Username, email and phone research through public sources and integrated premium data in one platform | Manual browser research from a known identifier; verify matches against source records |
 | **Namechk** | namechk.com | None | Check username/domain availability | Quick availability check across platforms |
 | **InstantUsername** | instantusername.com | None | Real-time username availability | Fast browser-based check |
 
